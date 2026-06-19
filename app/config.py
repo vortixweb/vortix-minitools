@@ -1,0 +1,5 @@
+APP_NAME = "Vortix MiniTools"
+APP_VERSION = "1.0.0"
+APP_AUTHOR = "VortixWeb"
+APP_SITE = "https://vortixweb.com.br"
+APP_SLOGAN = "Ferramentas gratuitas para negócios digitais"
