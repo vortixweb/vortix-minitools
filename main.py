@@ -48,7 +48,7 @@ class VortixMiniTools(ctk.CTk):
         self.btn_home = self.create_menu_button("Início", self.show_home)
         self.btn_qr = self.create_menu_button("QR Code", self.show_qr)
         self.btn_whatsapp = self.create_menu_button("Link WhatsApp", self.show_whatsapp)
-        self.btn_text = self.create_menu_button("Conversor de Texto", self.show_text)
+        self.btn_text = self.create_menu_button("Formatador ABNT", self.show_text)
         self.btn_image = self.create_menu_button("Compressor de Imagens", self.show_image)
         self.btn_site = self.create_menu_button("Verificador de Site", self.show_site)
 
